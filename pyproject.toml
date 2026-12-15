@@ -1,0 +1,22 @@
+[project]
+name = "delivery-logistics-optimization"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "highspy>=1.16.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "ortools>=9.15.6755",
+    "pandas>=3.1.2",
+    "pyomo>=6.11.0",
+    "scipy>=1.18.1",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "pytest>=9.2.0",
+]
